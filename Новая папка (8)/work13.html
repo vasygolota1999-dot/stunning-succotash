@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мультимедіа HTML5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-video">
+    <video autoplay muted loop>
+        <source src="video/background.mp4" type="video/mp4">
+    </video>
+</div>
+
+<header>
+    <h1>Мультимедіа в HTML5</h1>
+</header>
+
+<main>
+
+<section>
+    <h2>Відео через iframe</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+            title="YouTube video" frameborder="0" allowfullscreen></iframe>
+</section>
+
+<section>
+    <h2>Відео через &lt;video&gt;</h2>
+    <video width="500" controls>
+        <source src="video/sample.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>Аудіо</h2>
+    <audio controls>
+        <source src="audio/sample.mp3" type="audio/mpeg">
+    </audio>
+</section>
+
+<section>
+    <h2>Google Maps через iframe</h2>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2539.789847760173!2d30.523800576488876!3d50.45003347159021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce5e8b08ad17%3A0x99ee4aecf0b2b353!2z0JrQm9CG0JvQltCa0Jgg0JrQkNCa0JHQnNCbIC8g0JrQmNCa0J7QmNCa0JfQmCDQkdCS0J3QmNCbIQ!5e0!3m2!1suk!2sua!4v1700000000000" 
+        width="600" height="450" style="border:0;" allowfullscreen loading="lazy">
+    </iframe>
+</section>
+
+<section>
+    <h2>Посилання з різних частин зображення (Image Map)</h2>
+
+    <img src="img/map-example.jpg" usemap="#worldmap" width="600">
+
+    <map name="worldmap">
+        <area shape="rect" coords="50,50,200,200" href="https://google.com" target="_blank">
+        <area shape="circle" coords="350,150,60" href="https://youtube.com" target="_blank">
+        <area shape="poly" coords="450,50,550,150,480,250" href="https://openai.com" target="_blank">
+    </map>
+</section>
+
+<section>
+    <h2>Canvas + JavaScript</h2>
+    <canvas id="myCanvas" width="400" height="300"></canvas>
+</section>
+
+<section>
+    <h2>SVG приклад</h2>
+    <svg width="300" height="200">
+        <circle cx="100" cy="100" r="60" fill="red" />
+        <rect x="150" y="50" width="120" height="80" fill="blue" />
+    </svg>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
